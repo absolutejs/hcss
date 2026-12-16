@@ -1,0 +1,23 @@
+{
+  "contract": 2,
+  "identity": {
+    "name": "@absolutejs/hcss",
+    "category": "integrations",
+    "tagline": "Read HCSS HeavyJob data with client credentials",
+    "description": "Typed HCSS HeavyJob read client with client credentials, bounded transport, and validated pagination.",
+    "docsUrl": "https://github.com/absolutejs/hcss"
+  },
+  "discovery": {
+    "intents": ["read HCSS HeavyJob data with client credentials"],
+    "keywords": ["integrations", "hcss"]
+  },
+  "integration": {
+    "mode": "code-first",
+    "description": "Import @absolutejs/hcss in application code."
+  },
+  "settings": {
+    "type": "object",
+    "properties": {}
+  },
+  "wiring": []
+}
